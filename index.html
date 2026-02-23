@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pranshu Kushwaha · Cybersecurity Portfolio</title>
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container header-container">
+      <a href="#home" class="logo"><span>&lt;</span>P<span>K</span><span>&gt;</span></a>
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home" class="active">_home</a></li>
+          <li><a href="#whoami">_whoami</a></li>
+          <li><a href="#skills">_skills</a></li>
+          <li><a href="#education">_education</a></li>
+          <li><a href="#certifications">_certifications</a></li>
+          <li><a href="#projects">_projects</a></li>
+          <li><a href="#blog">_blog</a></li>
+          <li><a href="#achievements">_achievements</a></li>
+          <li><a href="#contact">_contact</a></li>
+        </ul>
+      </nav>
+      <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME / HERO -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-name">Pranshu <span class="accent">Kushwaha</span></h1>
+          <p class="hero-tagline">BCA Cyber Security · Bug Bounty Hunter · Aspiring Security Architect</p>
+          <p class="hero-intro">I uncover vulnerabilities before they can be exploited. Currently building <strong>ForensikIT</strong> – an AI‑enhanced CDR/IPDR forensic analysis platform. Passionate about securing digital frontiers, one bug at a time.</p>
+          <div class="cta-buttons">
+            <a href="#projects" class="btn btn-primary">View Work</a>
+            <a href="#contact" class="btn btn-outline">Let's Talk</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="image-frame">
+            <img src="images/profile.jpg" alt="Pranshu Kushwaha" class="profile-img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHOAMI (formerly About) -->
+    <section id="whoami" class="section">
+      <div class="container">
+        <h2 class="section-title">whoami</h2>
+        <div class="whoami-content">
+          <p>BCA Cyber Security student at JNU, Jaipur. I've discovered critical vulnerabilities (hardcoded creds, IDOR, data exposure) on live websites and built forensic tools like <strong>ForensikIT</strong> for CDR/IPDR analysis. Currently hunting on Meesho and expanding my skills in cloud security and Java.</p>
+          <p>When I'm not breaking things, I contribute to open‑source security tools, write about my findings, and participate in CTFs. I believe in responsible disclosure and making the internet a safer place.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Technical Arsenal</h2>
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h3>Web Security</h3>
+            <div class="skill-badges">
+              <span class="skill-badge">Burp Suite</span>
+              <span class="skill-badge">OWASP Top 10</span>
+              <span class="skill-badge">IDOR</span>
+              <span class="skill-badge">XSS</span>
+              <span class="skill-badge">SQLi</span>
+              <span class="skill-badge">CSRF</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3>Cryptography</h3>
+            <div class="skill-badges">
+              <span class="skill-badge">RSA</span>
+              <span class="skill-badge">AES</span>
+              <span class="skill-badge">SHA</span>
+              <span class="skill-badge">Blockchain basics</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3>Languages</h3>
+            <div class="skill-badges">
+              <span class="skill-badge">Python (advanced)</span>
+              <span class="skill-badge">Java (learning)</span>
+              <span class="skill-badge">C/C++ (beginner)</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3>Tools</h3>
+            <div class="skill-badges">
+              <span class="skill-badge">Nmap</span>
+              <span class="skill-badge">Wireshark</span>
+              <span class="skill-badge">Metasploit</span>
+              <span class="skill-badge">Kali Linux</span>
+              <span class="skill-badge">Git</span>
+              <span class="skill-badge">Bitwarden</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3>Cloud & Forensics</h3>
+            <div class="skill-badges">
+              <span class="skill-badge">AWS (in progress)</span>
+              <span class="skill-badge">Docker (basics)</span>
+              <span class="skill-badge">CDR/IPDR analysis</span>
+              <span class="skill-badge">Volatility (starting)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <div class="edu-item">
+          <h3>Bachelor of Computer Applications (Cyber Security)</h3>
+          <p class="edu-meta">JNU, Jaipur · 2024 – 2027 | Current CGPA: 8.5/10</p>
+          <p>Relevant coursework: Network Security, Cryptography, Digital Forensics, Ethical Hacking, Python Programming.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS & LEARNING -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <h2 class="section-title">Certifications & Labs</h2>
+        <ul class="list-items">
+          <li>eJPT (in progress – expected April 2026)</li>
+          <li>AWS Security Learning (flaws.cloud completed)</li>
+          <li>TryHackMe: Web Fundamentals, AD rooms</li>
+          <li>PortSwigger Labs: 20+ labs completed</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+          <!-- ForensikIT (highlighted) -->
+          <div class="project-card highlight">
+            <div class="project-header">
+              <h3 class="project-title">ForensikIT</h3>
+              <span class="project-badge ai">AI-Powered</span>
+            </div>
+            <p class="project-desc">CDR/IPDR forensic analysis tool for call/data records correlation. Parses millions of records, builds timelines, generates court‑ready reports. Now integrating machine learning for anomaly detection.</p>
+            <div class="project-tech">
+              <span>Python</span><span>Pandas</span><span>Scikit-learn</span><span>Data viz</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+              <a href="#" class="project-link"><i class="fas fa-blog"></i> Blog</a>
+            </div>
+          </div>
+          <!-- Mini‑Nmap -->
+          <div class="project-card">
+            <h3 class="project-title">Mini‑Nmap</h3>
+            <p class="project-desc">Lightweight port scanner built from scratch to understand networking and socket programming.</p>
+            <div class="project-tech">
+              <span>Python</span><span>sockets</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+              <a href="#" class="project-link"><i class="fas fa-blog"></i> Blog</a>
+            </div>
+          </div>
+          <!-- QuantumSafeHiddenMessenger -->
+          <div class="project-card">
+            <h3 class="project-title">QuantumSafeHiddenMessenger</h3>
+            <p class="project-desc">Combines AES‑256 + RSA + LSB steganography to hide encrypted messages in images.</p>
+            <div class="project-tech">
+              <span>Python</span><span>Cryptography</span><span>PIL</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+              <a href="#" class="project-link"><i class="fas fa-blog"></i> Blog</a>
+            </div>
+          </div>
+          <!-- Meesho Hunter -->
+          <div class="project-card">
+            <h3 class="project-title">Meesho Hunter</h3>
+            <p class="project-desc">Actively testing supplier.meesho.com; discovered multiple IDOR and data exposure issues (responsible disclosure).</p>
+            <div class="project-tech">
+              <span>Burp</span><span>manual testing</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link"><i class="fab fa-github"></i> GitHub (write‑up)</a>
+              <a href="#" class="project-link"><i class="fas fa-blog"></i> Blog</a>
+            </div>
+          </div>
+          <!-- APK Security Analyzer (planned) -->
+          <div class="project-card">
+            <h3 class="project-title">APK Security Analyzer</h3>
+            <p class="project-desc">Java tool to decompile Android apps, extract permissions, and detect hardcoded secrets. (planned)</p>
+            <div class="project-tech">
+              <span>Java</span><span>apktool</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+              <a href="#" class="project-link"><i class="fas fa-blog"></i> Blog</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG SECTION (new) -->
+    <section id="blog" class="section">
+      <div class="container">
+        <h2 class="section-title">Journal</h2>
+        <div class="blog-grid">
+          <article class="blog-card">
+            <div class="blog-date">Feb 24, 2026</div>
+            <h3><a href="#">Building ForensikIT: Lessons from parsing 10M CDRs</a></h3>
+            <p>How I optimized memory usage and used AI to detect anomalous call patterns.</p>
+            <a href="#" class="read-more">Read more →</a>
+          </article>
+          <article class="blog-card">
+            <div class="blog-date">Feb 10, 2026</div>
+            <h3><a href="#">My First IDOR on Meesho: A Tale of Responsible Disclosure</a></h3>
+            <p>The journey of finding, reporting, and getting rewarded for an IDOR vulnerability.</p>
+            <a href="#" class="read-more">Read more →</a>
+          </article>
+          <article class="blog-card">
+            <div class="blog-date">Jan 28, 2026</div>
+            <h3><a href="#">Steganography + Encryption: Building QuantumSafeHiddenMessenger</a></h3>
+            <p>Combining crypto and stego to create a tool for covert communication.</p>
+            <a href="#" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS (redesigned) -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <h2 class="section-title">Achievements</h2>
+        <div class="achievements-grid">
+          <div class="achievement-card">
+            <i class="fas fa-bug"></i>
+            <h3>5+ Vulnerabilities Found</h3>
+            <p>Hardcoded creds, IDOR, data exposure on merchantscourier.in</p>
+          </div>
+          <div class="achievement-card">
+            <i class="fas fa-tools"></i>
+            <h3>ForensikIT</h3>
+            <p>Built a forensic tool used in real CDR/IPDR analysis scenarios</p>
+          </div>
+          <div class="achievement-card">
+            <i class="fas fa-flag"></i>
+            <h3>CTF Regular</h3>
+            <p>Active participant in CTFs and bug bounty programs</p>
+          </div>
+          <div class="achievement-card">
+            <i class="fas fa-award"></i>
+            <h3>Hall of Fame</h3>
+            <p>Recognized by Meesho for responsible disclosure</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT (with form) -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Connect</h2>
+        <div class="contact-grid">
+          <!-- Social links column -->
+          <div class="contact-info">
+            <h3>Find me on</h3>
+            <div class="contact-links">
+              <div class="contact-item"><i class="fab fa-github"></i> <a href="https://github.com/pranshukvlogs" target="_blank">github.com/pranshukvlogs</a></div>
+              <div class="contact-item"><i class="fab fa-linkedin"></i> <a href="https://linkedin.com/in/pranshu-kushwaha198" target="_blank">linkedin.com/in/pranshu-kushwaha198</a></div>
+              <div class="contact-item"><i class="fab fa-Instagram"></i> <a href="https://Instagram.com/pranshu__kushwaha_x421" target="_blank">Instagram.com/pranshu__kushwaha_x421</a></div>
+              <div class="contact-item"><i class="fas fa-envelope"></i> <a href="mailto:pranshukushwaha198@gmail.com">pranshukushwaha198@gmail.com</a></div>
+              <div class="contact-item"><i class="fab fa-twitter"></i> <a href="https://twitter.com/Pranshu785099" target="_blank">@Pranshu785099</a></div>
+            </div>
+          </div>
+          <!-- Contact form column -->
+          <div class="contact-form">
+            <h3>Leave a message</h3>
+            <form id="contactForm" action="https://formspree.io/f/mjgeppap" method="post">
+              <div class="form-group">
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+              </div>
+              <div class="form-group">
+                <input type="email" id="email" name="email" placeholder="Your email" required>
+              </div>
+              <div class="form-group">
+                <select id="reason" name="reason">
+                  <option value="" disabled selected>Reason for connecting</option>
+                  <option value="project">Project collaboration</option>
+                  <option value="bug">Bug discussion</option>
+                  <option value="opportunity">Opportunity</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary submit-btn">Send message <i class="fas fa-paper-plane"></i></button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Pranshu Kushwaha · Crafted with 💚 for the cyber community · <span class="last-updated">Last sync: Feb 2026</span></p>
+    </div>
+  </footer>
+
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>
